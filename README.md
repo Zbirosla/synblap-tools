@@ -1,5 +1,7 @@
 # synblap-tools
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24679614.svg)](https://doi.org/10.5281/zenodo.24679614)
+
 Tools for **SYNBLAP-1k**, a dataset of 1,005 synthetic IFC building models with element-labelled terrestrial laser
 scans:
 
@@ -90,7 +92,8 @@ offset equal to the shift, and a copy shifted by 0.40 m loses the matches of wal
 
 ## Citation
 
-If you use the dataset or the tools, please cite the article (see `CITATION.cff`) and the dataset DOI.
+If you use the dataset or the tools, please cite the article (see `CITATION.cff`), the dataset DOI and the tools
+(DOI [10.5281/zenodo.24679614](https://doi.org/10.5281/zenodo.24679614), all versions).
 
 ## Licence
 

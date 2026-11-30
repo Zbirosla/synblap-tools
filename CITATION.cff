@@ -8,6 +8,7 @@ authors:
     affiliation: "Czech Technical University in Prague"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.24679614"
 repository-code: "https://github.com/Zbirosla/synblap-tools"
 preferred-citation:
   type: article
