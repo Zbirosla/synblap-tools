@@ -12,7 +12,7 @@ scans:
 | `match_ifc.py` | scores an IFC model, e.g. the output of a scan-to-BIM method, against the true model of a building, element by element | numpy, shapely, ifcopenshell |
 | `test_match_ifc.py` | self-tests of the scorer (identity and shifted copies) | as `match_ifc.py` |
 
-Dataset: [DOI of the SYNBLAP-1k index record on Zenodo] (CC BY-NC 4.0). The tools are MIT-licensed.
+Dataset: [10.5281/zenodo.24680409](https://doi.org/10.5281/zenodo.24680409) (CC BY-NC 4.0). The tools are MIT-licensed.
 
 ## Install
 
@@ -92,7 +92,7 @@ offset equal to the shift, and a copy shifted by 0.40 m loses the matches of wal
 
 ## Citation
 
-If you use the dataset or the tools, please cite the article (see `CITATION.cff`), the dataset DOI and the tools
+If you use the dataset or the tools, please cite the article (see `CITATION.cff`), the dataset ([10.5281/zenodo.24680409](https://doi.org/10.5281/zenodo.24680409)) and the tools
 (DOI [10.5281/zenodo.24679614](https://doi.org/10.5281/zenodo.24679614), all versions).
 
 ## Licence
