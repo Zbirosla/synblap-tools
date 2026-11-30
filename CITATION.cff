@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these tools or the SYNBLAP-1k dataset, please cite the article below."
+title: "synblap-tools: reader, consistency checker and scan-to-BIM scorer for SYNBLAP-1k"
+type: software
+authors:
+  - family-names: "Zbirovský"
+    given-names: "Slávek"
+    affiliation: "Czech Technical University in Prague"
+license: MIT
+version: "1.0.0"
+repository-code: "https://github.com/Zbirosla/synblap-tools"
+preferred-citation:
+  type: article
+  title: "SYNBLAP-1k: 1,005 synthetic IFC building models with element-labelled terrestrial laser scans for scan-to-BIM"
+  authors:
+    - family-names: "Zbirovský"
+      given-names: "Slávek"
+    - family-names: "Nežerka"
+      given-names: "Václav"
+  journal: "Automation in Construction"
+  year: 2026
+  status: submitted

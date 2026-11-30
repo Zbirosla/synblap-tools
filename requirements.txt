@@ -1,0 +1,4 @@
+numpy>=1.24
+laspy[lazrs]>=2.4
+shapely>=2.0
+ifcopenshell>=0.8
